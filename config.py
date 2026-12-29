@@ -1,1 +1,1 @@
-MAX_NOTES = 60
+MAX_NOTES = 65
