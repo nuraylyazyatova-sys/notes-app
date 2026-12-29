@@ -1,4 +1,5 @@
 class Note:
+    """Жазбаны сипаттайтын класс."""
     def __init__(self, title, text, tags):
         if not title:
             raise ValueError("title бос болмауы керек")
